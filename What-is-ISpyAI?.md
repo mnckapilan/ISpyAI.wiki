@@ -7,6 +7,8 @@ Kapilan M - [Linkedin](https://linkedin.com/in/kapilan-m/) / [Git](https://githu
 
 [Theodoros Kokkoris](https://github.com/tgkokk)
 
+[Victor Badoual](https://github.com/victorbadoual)
+
 [Eirik Albrektsen](https://github.com/Eirikalb)
 
 [Christian Maschka](https://github.com/chris28399)
