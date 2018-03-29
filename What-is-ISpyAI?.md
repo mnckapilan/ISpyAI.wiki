@@ -1,7 +1,15 @@
 
 ### ISpyAI was built in 24 hours at Imperial College London's annual hackathon, ICHack 18. It won the "Best Game/AR" category of the competition.
+[Devpost](https://devpost.com/software/ispyai)
 
+### Who built this?
+Kapilan M - [Linkedin](https://linkedin.com/in/kapilan-m/) / [Git](https://github.com/mnckapilan)
 
+[Theodoros Kokkoris](https://github.com/tgkokk)
+
+[Eirik Albrektsen](https://github.com/Eirikalb)
+
+[Christian Maschka](https://github.com/chris28399)
 
 ## Inspiration
 Take another look at the world of augmented reality games. Games like Ingress and Pokemon Go aim to bring players into the real world, but these often result in players simply standing around and staring at their screens.
