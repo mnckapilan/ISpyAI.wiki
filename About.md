@@ -36,8 +36,6 @@ When the user finds an object and takes a picture to verify their find, the pict
 ## Challenges we ran into
 All of them. For starters, none of the team members had ever seen android studio or app-development before. We spent the first few hours, browsing for tutorials and scrolling through loads of documentation.
 
-(Half the team might have slept twice as much as they should have)
-
 ## Accomplishments that we're proud of
 Staying alive. Working prototype. We are just glad you are reading this <3
 
